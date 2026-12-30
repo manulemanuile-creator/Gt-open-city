@@ -1,0 +1,6 @@
+{
+  "name": "GLB Studio Viewer",
+  "description": "Interactive dark-studio 3D model viewer for inspecting local .GLB and .GLTF files with realistic lighting, contact shadows, and automatic camera framing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
